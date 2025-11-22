@@ -1,0 +1,572 @@
+{
+  "version": "1.0",
+  "timestamp": "2025-11-22T14:30:35.870Z",
+  "totalGames": 6001,
+  "gameHistory": [
+    {
+      "gameNumber": 5902,
+      "winner": "b",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5903,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5904,
+      "winner": "w",
+      "turns": 35
+    },
+    {
+      "gameNumber": 5905,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5906,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5907,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5908,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5909,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5910,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5911,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5912,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5913,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5914,
+      "winner": "b",
+      "turns": 32
+    },
+    {
+      "gameNumber": 5915,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5916,
+      "winner": "w",
+      "turns": 49
+    },
+    {
+      "gameNumber": 5917,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5918,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5919,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5920,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5921,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5922,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5923,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5924,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5925,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5926,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5927,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5928,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5929,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5930,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5931,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5932,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5933,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5934,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5935,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5936,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5937,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5938,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5939,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5940,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5941,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5942,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5943,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5944,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5945,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5946,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5947,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5948,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5949,
+      "winner": "w",
+      "turns": 12
+    },
+    {
+      "gameNumber": 5950,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5951,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5952,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5953,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5954,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5955,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5956,
+      "winner": "b",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5957,
+      "winner": "w",
+      "turns": 47
+    },
+    {
+      "gameNumber": 5958,
+      "winner": "w",
+      "turns": 47
+    },
+    {
+      "gameNumber": 5959,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5960,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5961,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5962,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5963,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5964,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5965,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5966,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5967,
+      "winner": "w",
+      "turns": 49
+    },
+    {
+      "gameNumber": 5968,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5969,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5970,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5971,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5972,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5973,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5974,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5975,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5976,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5977,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5978,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5979,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5980,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5981,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5982,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5983,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5984,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5985,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5986,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5987,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5988,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5989,
+      "winner": "w",
+      "turns": 33
+    },
+    {
+      "gameNumber": 5990,
+      "winner": "b",
+      "turns": 32
+    },
+    {
+      "gameNumber": 5991,
+      "winner": "w",
+      "turns": 49
+    },
+    {
+      "gameNumber": 5992,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5993,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5994,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5995,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5996,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5997,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5998,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 5999,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 6000,
+      "winner": "draw",
+      "turns": 50
+    },
+    {
+      "gameNumber": 6001,
+      "winner": "draw",
+      "turns": 50
+    }
+  ],
+  "ais": {
+    "GuppyGambit": {
+      "name": "GuppyGambit",
+      "color": "w",
+      "personality": "Aggressive - favors early attacks",
+      "config": {
+        "gamma": 0.95,
+        "learningRate": 0.0005,
+        "epsilonDecay": 0.995,
+        "openingBook": [
+          {
+            "from": {
+              "x": 6,
+              "y": 1
+            },
+            "to": {
+              "x": 6,
+              "y": 3
+            }
+          },
+          {
+            "from": {
+              "x": 7,
+              "y": 0
+            },
+            "to": {
+              "x": 5,
+              "y": 2
+            }
+          }
+        ]
+      },
+      "stats": {
+        "gamesPlayed": 6001,
+        "wins": 460,
+        "losses": 246,
+        "draws": 5295,
+        "currentEpsilon": 0.05
+      },
+      "hasNeuralNetwork": false
+    },
+    "MinnowMind": {
+      "name": "MinnowMind",
+      "color": "b",
+      "personality": "Defensive - patient positional play",
+      "config": {
+        "gamma": 0.98,
+        "learningRate": 0.0003,
+        "epsilonDecay": 0.9975,
+        "openingBook": null
+      },
+      "stats": {
+        "gamesPlayed": 6001,
+        "wins": 246,
+        "losses": 460,
+        "draws": 5295,
+        "currentEpsilon": 0.05
+      },
+      "hasNeuralNetwork": false
+    }
+  },
+  "summary": {
+    "guppyWinRate": "7.7",
+    "minnowWinRate": "4.1"
+  }
+}

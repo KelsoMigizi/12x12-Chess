@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="12x12 Chess with Territory Control, Economy System, and PennyGup AI Training">
+    <meta name="author" content="Dean & Claude">
+    <title>🐟 PennyGup Chess - AI Training</title>
+    
+    <!-- p5.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.11/lib/p5.js"></script>
+    
+    <!-- TensorFlow.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.11.0/dist/tf.min.js"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="menu-system.css">
+    
+    <style>
+      #loading-screen {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: #191e28;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        transition: opacity 0.3s;
+      }
+      
+      #loading-screen.hidden {
+        opacity: 0;
+        pointer-events: none;
+      }
+      
+      .loading-text {
+        color: #fff;
+        font-family: Arial, sans-serif;
+        font-size: 24px;
+        margin-bottom: 20px;
+      }
+      
+      .loading-spinner {
+        width: 50px;
+        height: 50px;
+        border: 5px solid #333;
+        border-top: 5px solid #4299e1;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+      
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      
+      .loading-subtext {
+        color: #888;
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="loading-screen">
+      <div class="loading-text">🐟 Loading PennyGup Chess...</div>
+      <div class="loading-spinner"></div>
+      <div class="loading-subtext">Initializing AI training system</div>
+    </div>
+    
+    <div id="menu-overlay">
+      <div class="menu-content">
+        <h1 class="menu-title">🐟 PennyGup Chess</h1>
+        <p class="menu-subtitle">Territory Control • Economy • AI Training</p>
+        
+        <div class="menu-buttons">
+          <button class="menu-btn primary" id="btn-play-chess">♟️ Play Chess</button>
+          <button class="menu-btn" id="btn-train-ai">🤖 Train AI (Watch)</button>
+          <button class="menu-btn" id="btn-settings">⚙️ Settings</button>
+        </div>
+        
+        <div class="menu-footer">
+          Made with ❤️ by Dean & Claude<br>
+          v2.0 • Territory Control Edition
+        </div>
+      </div>
+    </div>
+    
+    <div id="mode-badge" class="mode-badge"></div>
+    <button id="return-menu-btn">← Main Menu</button>
+    <div id="sketch-holder"></div>
+    
+    <script type="module" src="sketch.js"></script>
+    
+    <script type="module">
+      let currentMode = null;
+      
+      window.addEventListener('load', () => {
+        setTimeout(() => {
+          const loadingScreen = document.getElementById('loading-screen');
+          if (loadingScreen) {
+            loadingScreen.classList.add('hidden');
+            setTimeout(() => loadingScreen.remove(), 300);
+          }
+        }, 500);
+      });
+      
+      document.getElementById('btn-play-chess').addEventListener('click', () => {
+        startMode('play');
+      });
+      
+      document.getElementById('btn-train-ai').addEventListener('click', () => {
+        startMode('train');
+      });
+      
+      document.getElementById('btn-settings').addEventListener('click', () => {
+        alert('Settings coming soon!\\n\\n• Toggle AI difficulty\\n• Adjust economy\\n• Change themes');
+      });
+      
+      document.getElementById('return-menu-btn').addEventListener('click', () => {
+        returnToMenu();
+      });
+      
+      function startMode(mode) {
+        currentMode = mode;
+        const menu = document.getElementById('menu-overlay');
+        menu.classList.add('hidden');
+        setTimeout(() => menu.classList.add('removed'), 500);
+        
+        document.getElementById('return-menu-btn').classList.add('visible');
+        const badge = document.getElementById('mode-badge');
+        badge.classList.add('visible');
+        
+        if (mode === 'play') {
+          badge.textContent = '♟️ Play Mode';
+          badge.style.background = 'rgba(66, 153, 225, 0.9)';
+          window.gameMode = 'play';
+        } else if (mode === 'train') {
+          badge.textContent = '🤖 Training Mode';
+          badge.style.background = 'linear-gradient(135deg, #48bb78 0%, #38a169 100%)';
+          window.gameMode = 'train';
+          
+          setTimeout(() => {
+            if (window.pennyGupTrainer) {
+              window.pennyGupTrainer.runBatch(1000, 50);
+              console.log('🎓 Auto-started AI training (1000 games)');
+            }
+          }, 1000);
+        }
+      }
+      
+      function returnToMenu() {
+        if (window.pennyGupTrainer) {
+          window.pennyGupTrainer.stop();
+        }
+        
+        document.getElementById('return-menu-btn').classList.remove('visible');
+        document.getElementById('mode-badge').classList.remove('visible');
+        
+        const menu = document.getElementById('menu-overlay');
+        menu.classList.remove('removed');
+        menu.classList.remove('hidden');
+        
+        if (window.resetGame) {
+          window.resetGame();
+        }
+        
+        currentMode = null;
+        window.gameMode = null;
+      }
+      
+      window.getCurrentMode = () => currentMode;
+    </script>
+  </body>
+</html>
